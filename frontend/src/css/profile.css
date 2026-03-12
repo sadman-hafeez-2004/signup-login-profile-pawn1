@@ -1,0 +1,86 @@
+.main-box{
+    height: 300px;
+    width: 100%;
+    position: relative;
+}
+.cover-box{
+    height: 250px;
+    width: 100%;
+    background-color: ghostwhite;
+    position: absolute;
+}
+.cover-box img{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+}
+.profile-box{
+    height: 150px;
+    width: 150px;
+    background-color: gainsboro;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    border: 2px solid #9d9d9d;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.profile-box img{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+}
+.text-box{
+    width: 100%;
+}
+.second-text-box{
+    width: fit-content;
+    position: absolute;
+    right: 0;
+    left: 0;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.text-line{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.edit{
+    height: 30px;
+    width: 30px;
+}
+.edit img{
+    height: 30px;
+}
+.edit-button{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+.edit-button a img{
+    height: 50px;
+    width: 50px;
+}
+.log-out{
+    background-color: red;
+    width: 200px;
+}

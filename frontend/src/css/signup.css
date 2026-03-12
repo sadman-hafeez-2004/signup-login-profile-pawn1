@@ -1,0 +1,45 @@
+.main{
+    background-color: #00b4d8;
+    margin: auto;
+    width: fit-content;
+    padding: 8px 36px;
+    border: 2px solid #caf0f8;
+    border-radius: 10px;
+}
+.form-box form{
+    display: flex;
+    flex-direction: column ;
+    gap: 10px;
+}
+.profile{
+    width: 240px;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #90e0ef;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center
+;
+}
+.profile p{
+    margin: 0;
+    padding: 0;
+
+}
+.profile input{
+    display: none;
+}
+.agree{
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+}
+.agree input{
+    height: 20px;
+    width: 20px;
+}
+.agree p{
+    margin: 0;
+}
